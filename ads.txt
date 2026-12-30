@@ -4,6 +4,7 @@
 adform.com, 2671, RESELLER
 adform.com, 3393, RESELLER, 9f5210a2f0999e32
 adform.com, 768, RESELLER, 9f5210a2f0999e32 #connectad
+google.com, pub-7516472210573109, DIRECT, f08c47fec0942fa0
 ad-generation.jp, 12474, RESELLER, 7f4ea9029ac04e53
 adintouch.com, 10017, RESELLER #nativo
 admanmedia.com, 2223, DIRECT
